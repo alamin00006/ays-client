@@ -1,19 +1,25 @@
 import About from "@/components/About/About";
 import Banner from "@/components/Banner/Banner";
 import Footer from "@/components/Footer/Footer";
-import Mission from "@/components/Mission/Mission";
 import Navbar from "@/components/Navbar/Navbar";
-import Vision from "@/components/Vision/Vision";
+import OurDifferent from "@/components/OurDifferent/OurDifferent";
+import Reviews from "@/components/Reviews/Reviews";
+import CivilService from "@/components/ServiceOffering/CivilService";
+import ElectroMechanicalService from "@/components/ServiceOffering/ElectroMechanicalService";
+import ServiceOffering from "@/components/ServiceOffering/ServiceOffering";
 
 export default function Home() {
   return (
     <>
       <Navbar />
+      <Banner />
       <div className="custom-container">
-        <Banner />
         <About />
-        <Mission />
-        <Vision />
+        <OurDifferent />
+        <ServiceOffering />
+        <ElectroMechanicalService />
+        <CivilService />
+        <Reviews />
       </div>
 
       <Footer />

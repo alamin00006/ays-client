@@ -1,16 +1,22 @@
+import Image from "next/image";
+
 const Banner = () => {
   return (
-    <section
-      id="banner"
-      className="h-screen flex items-center justify-center bg-cover bg-center bg-[url('https://source.unsplash.com/1600x900/?nature,water')]"
-    >
-      <div className="text-center text-white bg-black bg-opacity-50 p-8 rounded">
-        <h1 className="text-4xl md:text-5xl font-bold">
-          Welcome to My Website
-        </h1>
-        <p className="mt-4 text-lg">Your vision, our mission</p>
-        <button className="mt-6 btn btn-primary">Get Started</button>
+    <section className="relative md:block sm:hidden w-full 2xl:h-[calc(100vh-300px)] md:h-[calc(100vh)] sm:h-[calc(100vh-280px)]  flex items-center justify-start overflow-hidden">
+      {/* Background Image */}
+      <div className="absolute inset-0">
+        <Image
+          width={220}
+          height={50}
+          src="/images/house-keeping.jpg"
+          alt="Hero Background"
+          quality={100}
+          unoptimized={true}
+          className="w-full h-full object-cover"
+        />
       </div>
+
+      {/* Content */}
     </section>
   );
 };

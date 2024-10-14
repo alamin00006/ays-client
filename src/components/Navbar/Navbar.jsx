@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import Link from "next/link";
+
 import Image from "next/image";
 
 const Navbar = () => {
@@ -8,8 +8,8 @@ const Navbar = () => {
 
   return (
     <nav className="bg-[#202f5e] text-white sticky top-0 z-50">
-      <div className="custom-container flex justify-between items-center p-4">
-        <div className=" sm:w-[100px] md:w-[100px] md:h-[50px] sm:h-[30px] mt-[-40px] p-4">
+      <div className="custom-container flex justify-between items-center md:p-4 sm:p-8">
+        <div className=" w-[100px] md:h-[50px] sm:h-[30px] md:mt-[-40px] sm:mt-[-65px] p-4 ms-[-40px] ">
           <Image
             width={200}
             height={70}
@@ -64,7 +64,7 @@ const Navbar = () => {
           </li>
           <li>
             <a
-              href="#mission"
+              href="#about"
               className="block py-2 px-2 hover:bg-gray-700 rounded"
             >
               Mission
@@ -72,7 +72,7 @@ const Navbar = () => {
           </li>
           <li>
             <a
-              href="#vision"
+              href="#about"
               className="block py-2 px-2 hover:bg-gray-700 rounded"
             >
               Vision
