@@ -48,7 +48,7 @@ const Navbar = () => {
         >
           <li>
             <a
-              href="#banner"
+              href="#about"
               className="block py-2 px-2 hover:bg-gray-700 rounded"
             >
               Home
@@ -76,6 +76,22 @@ const Navbar = () => {
               className="block py-2 px-2 hover:bg-gray-700 rounded"
             >
               Vision
+            </a>
+          </li>
+          <li>
+            <a
+              href="#services"
+              className="block py-2 px-2 hover:bg-gray-700 rounded"
+            >
+              Services
+            </a>
+          </li>
+          <li>
+            <a
+              href="#contact-us"
+              className="block py-2 px-2 hover:bg-gray-700 rounded"
+            >
+              Contact Us
             </a>
           </li>
         </ul>

@@ -4,8 +4,7 @@ import Footer from "@/components/Footer/Footer";
 import Navbar from "@/components/Navbar/Navbar";
 import OurDifferent from "@/components/OurDifferent/OurDifferent";
 import Reviews from "@/components/Reviews/Reviews";
-import CivilService from "@/components/ServiceOffering/CivilService";
-import ElectroMechanicalService from "@/components/ServiceOffering/ElectroMechanicalService";
+
 import ServiceOffering from "@/components/ServiceOffering/ServiceOffering";
 
 export default function Home() {
@@ -17,8 +16,7 @@ export default function Home() {
         <About />
         <OurDifferent />
         <ServiceOffering />
-        <ElectroMechanicalService />
-        <CivilService />
+
         <Reviews />
       </div>
 
