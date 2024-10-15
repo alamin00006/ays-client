@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <Banner />
+      {/* <Banner /> */}
       <div className="custom-container">
         <About />
         <OurDifferent />

@@ -22,13 +22,13 @@ const Footer = () => {
           <h3 className="text-xl font-semibold text-white mb-3">Contact Us</h3>
           <ul className="space-y-2">
             <li className="flex items-center justify-center md:justify-start">
-              <FaEnvelope className="mr-2" /> info@aif.com.bd
+              <FaEnvelope className="mr-2" /> allinfairltd@gmail.com
             </li>
             <li className="flex items-center justify-center md:justify-start">
-              <FaPhoneAlt className="mr-2" /> +880 2488-12071, 72, 73, 74
+              <FaPhoneAlt className="mr-2" /> +8801742-400001, +8801962-550822
             </li>
             <li className="flex items-center justify-center md:justify-start">
-              <FaGlobe className="mr-2" /> www.aif.com.bd
+              <FaGlobe className="mr-2" /> www.allinfairbd.com
             </li>
           </ul>
         </div>
@@ -40,8 +40,7 @@ const Footer = () => {
           </h3>
           <p className="flex items-center justify-center md:justify-start">
             <FaMapMarkerAlt className="mr-2" />
-            Uday Tower, 57 & 57A Gulshan Avenue, Gulshan-1, Dhaka-1212,
-            Bangladesh
+            Uday Tower 57 & 57A Gulshan Avenue Gulshan-1, Dhaka-1212.
           </p>
         </div>
       </div>
