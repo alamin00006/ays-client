@@ -1,14 +1,30 @@
+import Image from "next/image";
+
 const Vision = () => {
   return (
-    <section id="vision" className="py-20 bg-gray-100">
-      <div className="container mx-auto text-center px-4">
-        <h2 className="text-3xl md:text-4xl font-bold mb-6">Our Vision</h2>
-        <p className="text-lg max-w-2xl mx-auto">
-          To be the leading provider of innovative solutions that transform
-          industries and improve lives around the globe.
-        </p>
+    <div
+      className="md:p-20 h-full sm:p-5 bg-[#202f5e] bg-cover bg-center  flex flex-col items-center mb-48 mt-10 custom-container"
+      style={{ backgroundImage: "url('/images/background.png')" }}
+    >
+      {" "}
+      {/* Flexbox for centering */}
+      <div className="sm:w-[100px] md:w-[300px] md:h-[50px] sm:h-[30px]  ">
+        <Image
+          width={200}
+          height={70}
+          className="w-full object-contain "
+          src="/images/eye-icon.png"
+          alt="Mission Logo"
+        />
       </div>
-    </section>
+      <h3 className=" text-3xl   font-bold bg-white text-black px-10 py-2 rounded-full uppercase mt-36 mb-3">
+        Vision
+      </h3>
+      <p className=" text-center  ">
+        To make people’s lives better by upholding impeccable standards at what
+        we do.
+      </p>
+    </div>
   );
 };
 

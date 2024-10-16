@@ -2,6 +2,7 @@
 import { useState } from "react";
 
 import Image from "next/image";
+import Link from "next/link";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -63,20 +64,20 @@ const Navbar = () => {
             </a>
           </li>
           <li>
-            <a
-              href="#about"
+            <Link
+              href="/mission"
               className="block py-2 px-2 hover:bg-gray-700 rounded"
             >
               Mission
-            </a>
+            </Link>
           </li>
           <li>
-            <a
-              href="#about"
+            <Link
+              href="/vision"
               className="block py-2 px-2 hover:bg-gray-700 rounded"
             >
               Vision
-            </a>
+            </Link>
           </li>
           <li>
             <a
