@@ -9,7 +9,7 @@ import ServiceOffering from "@/components/ServiceOffering/ServiceOffering";
 export default function Home() {
   return (
     <>
-      <Banner />
+      {/* <Banner /> */}
       <div className="custom-container">
         <About />
         <OurDifferent />

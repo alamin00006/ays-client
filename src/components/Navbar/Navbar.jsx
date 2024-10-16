@@ -8,9 +8,9 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="bg-[#202f5e] text-white sticky top-0 z-50">
-      <div className="custom-container flex justify-between items-center md:p-4 sm:p-8">
-        <div className=" w-[100px] md:h-[50px] sm:h-[30px] md:mt-[-40px] sm:mt-[-65px] p-4 ms-[-40px] ">
+    <nav className="bg-[#202f5e] text-white sticky top-0 z-50 border-b border-white">
+      <div className="custom-container flex justify-between items-center md:p-4 sm:p-5">
+        <div className=" w-[100px] md:h-[50px] sm:h-[30px] md:mt-[-40px] sm:mt-[-50px] p-6 ms-[-40px] ">
           <Image
             width={200}
             height={70}
@@ -64,20 +64,20 @@ const Navbar = () => {
             </a>
           </li>
           <li>
-            <Link
-              href="/mission"
+            <a
+              href="#mission"
               className="block py-2 px-2 hover:bg-gray-700 rounded"
             >
               Mission
-            </Link>
+            </a>
           </li>
           <li>
-            <Link
-              href="/vision"
+            <a
+              href="#vision"
               className="block py-2 px-2 hover:bg-gray-700 rounded"
             >
               Vision
-            </Link>
+            </a>
           </li>
           <li>
             <a

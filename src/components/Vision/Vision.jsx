@@ -17,7 +17,7 @@ const Vision = () => {
           alt="Mission Logo"
         />
       </div>
-      <h3 className=" text-3xl   font-bold bg-white text-black px-10 py-2 rounded-full uppercase mt-36 mb-3">
+      <h3 className=" text-3xl font-bold bg-white text-black px-10 py-2 rounded-full uppercase mt-36 mb-3">
         Vision
       </h3>
       <p className=" text-center  ">
